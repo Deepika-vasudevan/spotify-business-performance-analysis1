@@ -418,6 +418,8 @@ are designed to provide focused views of the business and music performance.
 
 ### Dashboard Page 1 – Executive Overview
 
+<img width="1325" height="739" alt="spotify page1" src="https://github.com/user-attachments/assets/e890388a-ee79-4a60-bcc6-2d8efefaf20f" />
+
 **Purpose:** Present a high-level snapshot of Spotify's business performance
 through key financial indicators and revenue comparisons.
 
@@ -445,6 +447,8 @@ through key financial indicators and revenue comparisons.
   the Revenue Growth % as a like-for-like growth rate.
 
 ### Dashboard Page 2 – Financial Performance
+
+<img width="1327" height="738" alt="spotify page2" src="https://github.com/user-attachments/assets/915f0b08-7ed3-42f2-98e4-a9cd366c85d8" />
 
 **Purpose:** Focus on profitability, operating performance, cash flow and
 expense analysis.
@@ -478,6 +482,8 @@ expense analysis.
 
 ### Dashboard Page 3 – Subscribers and Market Intelligence
 
+<img width="1332" height="741" alt="spotify page3" src="https://github.com/user-attachments/assets/2897f9e1-8104-4176-96b1-d783c4f5e8fe" />
+
 **Purpose:** Bring together country revenue, premium revenue, advertising
 revenue and subscriber/MAU information for a business and market-oriented view.
 
@@ -510,6 +516,8 @@ The README does not assume subscriber growth rates or market rankings that
 are not explicitly defined by the supplied measures.
 
 ### Dashboard Page 4 – Music Charts and Streaming Intelligence
+
+<img width="1333" height="735" alt="spotify page4" src="https://github.com/user-attachments/assets/fdc9d931-c815-4d22-b012-823e898b827c" />
 
 **Purpose:** Explore weekly Spotify chart performance, streaming activity,
 track and artist performance, and rank movement across the selected markets.
